@@ -1,0 +1,60 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+build/
+cmake-build-*/
+
+# Firmware/linker generated artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+*.axf
+*.out
+
+# Compiler dependency and analysis files
+*.o
+*.obj
+*.d
+*.su
+*.cyclo
+*.gcno
+*.gcda
+*.gcov
+
+# Local IDE and workspace state
+.metadata/
+.recommenders/
+.settings/com.st.stm32cube.ide.mcu.sfrview.prefs
+*.launch.bak
+
+# CMSIS-DSP payloads not used by this firmware build
+Drivers/CMSIS-DSP/ComputeLibrary/
+Drivers/CMSIS-DSP/Documentation/
+Drivers/CMSIS-DSP/Examples/
+Drivers/CMSIS-DSP/Source/
+
+# Logs, temporary files, and editor backups
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*~
+*.swp
+*.swo
+
+# Archives and packaged submissions
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
