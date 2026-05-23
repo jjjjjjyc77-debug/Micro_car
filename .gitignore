@@ -40,6 +40,8 @@ Drivers/CMSIS-DSP/Source/
 *.log
 *.tmp
 *.temp
+*.pyc
+__pycache__/
 *.bak
 *.orig
 *.rej
